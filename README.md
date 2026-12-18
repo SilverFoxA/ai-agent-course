@@ -3,6 +3,9 @@
 Build AI agents in Python with Claude, from scratch. No framework: the loop is written by hand, so you can see every
 step. Each episode is one project in its own folder, and the project grows as the course goes on.
 
+Watch the course on YouTube: [the playlist](https://www.youtube.com/playlist?list=PLR54VSvrZO50) on
+[my channel](https://www.youtube.com/@SilverFoxA).
+
 | Episode | Folder | What you build |
 | --- | --- | --- |
 | 1. Build your first AI agent in Python | [`inbox-agent/`](inbox-agent) | An agent that works through an inbox: reads emails, drafts replies, adds tasks, asks before it sends, and remembers what you tell it |
