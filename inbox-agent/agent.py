@@ -42,10 +42,12 @@ def run(messages):
         for block in response.content:
             if block.type == "tool_use":
                 print(f"  -> {block.name} {block.input}")
+                content, is_error = run_tool(block.name, block.input)
                 results.append({
                     "type": "tool_result",
                     "tool_use_id": block.id,
-                    "content": run_tool(block.name, block.input),
+                    "content": content,
+                    "is_error": is_error,
                 })
         messages.append({"role": "user", "content": results})
 

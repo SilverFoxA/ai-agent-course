@@ -8,3 +8,6 @@ __pycache__/
 */outbox/
 */memory.md
 */tasks.md
+
+credentials.json
+token*.json
